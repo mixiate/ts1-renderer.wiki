@@ -1,0 +1,1 @@
+Sprites in The Sims use a 256 color palette per tile. Each frame of your object can use a different palette ID by keyframing it. Any frames that share the same palette ID will be palettized using the same palette. For consistency, you may wish to use only a single palette for an entire object, but if different frames feature very different colors, multiple palettes could be best.
