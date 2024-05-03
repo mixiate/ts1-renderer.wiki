@@ -1,4 +1,4 @@
-Objects in The Sims often have different states or multiple frames of animation. You can render these frames with The Sims Renderer using any of Blenders animation or keyframing abilities.
+Objects in The Sims often have different states or multiple frames of animation. You can render these frames with the TS1 Renderer using any of Blenders animation or keyframing abilities.
 
 The add-on will render the amount of frames in Blender's current frame range. It also keeps track of the minimum and maximum range for your object, in case you want to re-render only selected frames.
 
