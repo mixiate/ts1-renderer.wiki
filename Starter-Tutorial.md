@@ -8,7 +8,7 @@ To replace the sprites in an object, you need to export an objects description f
 
 ![tmogexport](https://github.com/mixsims/ts1-renderer/assets/167040362/e805d906-d420-4cae-90d1-c4cc1c8307aa)
 
-Enable The Sims Renderer add-on in your Blender preferences. It will add a tab in the sidebar where you can use the add-on. Create a new file and press Setup on the tab, and then fill in the path to the compiler. Save your blend file in the folder with the exported xml and name it the same as the xml file. Press compile to make sure the compiler can find all your files, so that we are ready to replace the sprites.
+Enable the TS1 Renderer add-on in your Blender preferences. It will add a tab in the sidebar where you can use the add-on. Create a new file and press Setup on the tab, and then fill in the path to the compiler. Save your blend file in the folder with the exported xml and name it the same as the xml file. Press compile to make sure the compiler can find all your files, so that we are ready to replace the sprites.
 
 Since we're making a 2x1 table, set the x dimension to 2. This object uses flipped sprites, which means only 2 angles are rendered, and the other 2 are flipped. Turn off Render NW and Render SW so we can do the same. In the xml file we can see that this object is using sprite ids 100 and 101. Set our base sprite id to 100 so that we will replace these sprites in the object. Multi tile objects will have consecutive sprite IDs per tile, starting from the base.
 
@@ -20,7 +20,7 @@ You can press the "Set resolution and camera" button to set the active camera an
 
 ![blenderviewport](https://github.com/mixsims/ts1-renderer/assets/167040362/512350b2-b905-4a30-bab9-ee7225912948)
 
-The Sims Renderer currently only supports rendering with Cycles. Set the rendering settings how you would like. Turn off the noise threshold and denoising for best results. The sample count does not need to be huge. Use GPU acceleration if you can otherwise rendering will take a long time.
+TS1 Renderer currently only supports rendering with Cycles. Set the rendering settings how you would like. Turn off the noise threshold and denoising for best results. The sample count does not need to be huge. Use GPU acceleration if you can otherwise rendering will take a long time.
 
 Now press render, split, update xml and compile. Once you know everything is working you can turn on the auto options to do these in sequence automatically. If we set everything up right our object should be done. Load it in the transmogrifier to see the result.
 
