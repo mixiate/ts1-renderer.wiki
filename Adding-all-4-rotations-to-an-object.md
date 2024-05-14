@@ -1,10 +1,6 @@
-Many objects in The Sims use flipped sprites for 2 rotations. All 4 rotations can easily be added to an object by modifying the draw groups. Lets add these to the table from the [[Starter Tutorial]].
+Many objects in The Sims use flipped sprites for 2 rotations. All 4 rotations can be added to the draw groups of an object by pressing the Add Rotations button in the add-on. It will attempt to convert all draw groups to ones that use all 4 rotations of a sprite. In some cases where the draw groups are too complicated, it will not be able to convert it, and a message will be outputted with the draw group id and name.
 
-TS1 Renderer does not have any way to edit the draw groups of an object, but you can easily do this by editing the XML file in a good text editor.
-
-The draw groups in our object use flipped sprites from both tiles, we need to modify these to use all four rotations from each tile. As draw groups always have 12 entries in the same order, and our object only uses one item per entry, the easiest thing to do is simply replace them with this premade draw group list. You need to change the spriteid to reference the correct sprite. In this case the left side draw group uses 100, and the right side draw group uses 101. You don't need to worry about any of the other values.
-
-Once the draw groups are correct, we can now render our object in Blender with all 4 rotations enabled.
+If you need to manually edit the draw groups of an object, you can do so by editing the xml file. Draw groups and sprites have a consistent order so if you want to add all 4 rotations manually you can copy from this example draw group with a single item per list.
 
 ```
       <drawgroupitemlist dirflags="1" zoom="1">
