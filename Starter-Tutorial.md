@@ -1,4 +1,5 @@
 For this tutorial you will need:
+* The Sims 1
 * [The Sims Transmogrifier](https://web.archive.org/web/20111109090310/https://www.thesimstransmogrifier.com/Transmogrifier.htm)
 * [Blender](https://www.blender.org/)
 * [TS1 Renderer](https://github.com/mixsims/ts1-renderer)
