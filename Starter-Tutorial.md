@@ -11,9 +11,12 @@ To replace the sprites in an object, you need to export an objects description f
 
 Enable the TS1 Renderer add-on in your Blender preferences. It will add a tab in the sidebar where you can use the add-on. Create a new file and press Setup on the tab, and then fill in the path to the compiler. Save your blend file in the folder with the exported xml and name it the same as the xml file. Press compile to make sure the compiler can find all your files, so that we are ready to replace the sprites.
 
-Since we're making a 2x1 table, set the x dimension to 2. This object uses flipped sprites, which means only 2 angles are rendered, and the other 2 are flipped. Turn off Render NW and Render SW so we can do the same. In the xml file we can see that this object is using sprite ids 100 and 101. Set the base sprite id to 100 so that we will replace these sprites in the object. Multi tile objects will have consecutive sprite IDs per tile, starting from the base.
+Since we're making a 2x1 table, set the x dimension to 2. This object uses flipped sprites, which means only 2 angles are rendered, and the other 2 are flipped. Turn off Render NW and Render SW so we can do the same.
+Alternatively you can add all 4 rotations to the object's draw groups by pressing the Add Rotations button. This lets you render all 4 rotations and the object will use them. You can find out more on the [[Adding all 4 rotations to an object]] page.
 
-![ui](https://github.com/mixsims/ts1-renderer/assets/167040362/59690dc3-b036-4bfe-93b8-d4b352742b93)
+In the xml file we can see that this object is using sprite ids 100 and 101. Set the base sprite id to 100 so that we will replace these sprites in the object. Multi tile objects will have consecutive sprite IDs per tile, starting from the base.
+
+![ui](https://github.com/mixsims/ts1-renderer/assets/167040362/24aa7336-6972-4593-adf8-41f4af16e8f5)
 
 Now we can make the model. For this tutorial I will just be using a few cubes. If you need help with the size and position, you can turn on visibilty of the "The Sims Object Bounds" in the object list. This shows the total size of the tiles that your object is taking up. A table in The Sims needs to be about 0.84 units tall.
 
