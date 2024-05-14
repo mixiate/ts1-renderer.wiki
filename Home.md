@@ -17,5 +17,5 @@ If you only want to render sprites that are suitable for use with The Sims 1, yo
 ***
 # Tips for making objects
 * [[Adding all 4 rotations to an object]]
-* [[Managing draw groups]]
+* [[Managing sprite IDs and draw groups]]
 * [[Counters and tiling objects]]
