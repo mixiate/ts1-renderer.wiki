@@ -10,11 +10,11 @@ To replace the sprites in an object, you need to export an objects description f
 
 Enable the TS1 Renderer add-on in your Blender preferences. It will add a tab in the sidebar where you can use the add-on. Create a new file and press Setup on the tab, and then fill in the path to the compiler. Save your blend file in the folder with the exported xml and name it the same as the xml file. Press compile to make sure the compiler can find all your files, so that we are ready to replace the sprites.
 
-Since we're making a 2x1 table, set the x dimension to 2. This object uses flipped sprites, which means only 2 angles are rendered, and the other 2 are flipped. Turn off Render NW and Render SW so we can do the same. In the xml file we can see that this object is using sprite ids 100 and 101. Set our base sprite id to 100 so that we will replace these sprites in the object. Multi tile objects will have consecutive sprite IDs per tile, starting from the base.
+Since we're making a 2x1 table, set the x dimension to 2. This object uses flipped sprites, which means only 2 angles are rendered, and the other 2 are flipped. Turn off Render NW and Render SW so we can do the same. In the xml file we can see that this object is using sprite ids 100 and 101. Set the base sprite id to 100 so that we will replace these sprites in the object. Multi tile objects will have consecutive sprite IDs per tile, starting from the base.
 
-![blenderaddonsettings](https://github.com/mixsims/ts1-renderer/assets/167040362/13a5a079-739c-4e7b-9528-3a922a014aff)
+![ui](https://github.com/mixsims/ts1-renderer/assets/167040362/59690dc3-b036-4bfe-93b8-d4b352742b93)
 
-Now we can make our model. For this tutorial I will just be using a few cubes. If you need help with the size and position, you can turn on visibilty of the "The Sims Object Bounds" in the object list. This shows the total size of the tiles that your object is taking up. A table in The Sims needs to be about 0.84 units tall.
+Now we can make the model. For this tutorial I will just be using a few cubes. If you need help with the size and position, you can turn on visibilty of the "The Sims Object Bounds" in the object list. This shows the total size of the tiles that your object is taking up. A table in The Sims needs to be about 0.84 units tall.
 
 You can press the "Set resolution and camera" button to set the active camera and image size to The Sims 1 dimensions. Activate the camera and zoom 1:1 to see how your object will look in-game. Press the compass buttons to rotate the camera to that direction. If you want you can parent lights to "The Sims Rotation Origin" object so that they will follow the camera.
 
