@@ -5,6 +5,7 @@ Welcome the TS1 Renderer wiki!
 # Tutorials
 These tutorials explain how the TS1 Renderer works, and how you can use it together with [TS1 Compiler](https://github.com/mixsims/ts1-compiler) to render sprites and create objects.
 
+* [[Installing the add‐on]]
 * [[Starter Tutorial]]
 * [[Rendering multiple frames]]
 * [[Palettes]]
