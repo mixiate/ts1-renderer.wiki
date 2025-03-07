@@ -8,9 +8,9 @@ TS1 Renderer uses the material variants system from Blender's gltf add-on. In th
 
 Once your variants are set up, the add-on will render or compile the currently active variant. You can also enable the options to render or compile all of them at once.
 
-The first variant in the list will become your main object. All the variants will be based on this one, copying everything and replacing the sprites and guids. If you want to do any modifications to the object, it should be done to the main variant only, as the compiler will overwrite any changes to any sub variants. After you've changed the main object you should recompile the variants to update them.
+The first variant in the list will become your main object. All the variants will be based on this one, copying everything and replacing the sprites and GUIDs. If you want to do any modifications to the object, it should be done to the main variant only, as the compiler will overwrite any changes to any sub variants. After you've changed the main object you should recompile the variants to update them.
 
-Objects need new guids for each variant, or The Sims will not see each object as being distinct. Use the Transmogrifier to clone your object for each variant, and name the files correctly so that the compiler can find them.
+Objects need new GUIDs for each variant, or The Sims will not see each object as being distinct. Use the Transmogrifier to clone your object for each variant, and name the files correctly so that the compiler can find them.
 
 ![tmogvariants](https://github.com/mixsims/ts1-renderer/assets/167040362/4e2fe3e0-1e2d-4855-abca-dc4a9e57c7a9)
 
