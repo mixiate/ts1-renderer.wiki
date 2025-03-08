@@ -26,6 +26,6 @@ You can press the "Set resolution and camera" button to set the active camera an
 
 TS1 Renderer currently only supports rendering with Cycles. Set the rendering settings how you would like. Turn off the noise threshold and denoising for best results. The sample count does not need to be huge. Use GPU acceleration if you can otherwise rendering will take a long time.
 
-Now press render, split, update xml and compile. Once you know everything is working you can turn on the auto options to do these in sequence automatically. If we set everything up right our object should be done. It will now be available in-game to use.
+Now press render, split, update xml and compile. Once you know everything is working you can turn on the auto options to do these in sequence automatically. If we set everything up right our object should be done. It will now be available in-game to use. Do not use The Transmogrifiers import function; the compiler produces the updated iff file. If the game or The Transmogrifier can't find your file and isn't showing any changes, [check here](https://github.com/mixiate/ts1-renderer/wiki#compiler-issue-with-admin-permissions).
 
 ![tmogviewer](https://github.com/mixsims/ts1-renderer/assets/167040362/835b20c8-587a-49a8-ba98-9f0aeba505d2)
