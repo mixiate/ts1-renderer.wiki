@@ -13,7 +13,7 @@ These tutorials explain how the TS1 Renderer works, and how you can use it toget
 
 ***
 # Compiler issue with admin permissions
-If you run The Sims 1 or The Transmogrifier with admin permissions, the compiler will write files to a folder that they can't read.
+If you run The Sims 1 (non legacy) or The Transmogrifier with admin permissions, the compiler will write files to a folder that they can't read.
 
 Files will be placed in the `C:\Users\x\AppData\Local\VirtualStore\Program Files (x86)\Maxis\The Sims\Downloads` folder. You'll have to manually copy them to your actual sims folder.
 
