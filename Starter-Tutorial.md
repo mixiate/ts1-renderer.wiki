@@ -20,7 +20,7 @@ In the xml file we can see that this object is using sprite ids 100 and 101. Set
 
 Now we can make the model. For this tutorial I will just be using a few cubes. If you need help with the size and position, you can turn on visibilty of the "The Sims Object Bounds" in the object list. This shows the total size of the tiles that your object is taking up. A table in The Sims needs to be about 0.84 units tall.
 
-You can press the "Set resolution and camera" button to set the active camera and image size to The Sims 1 dimensions. Activate the camera and zoom 1:1 to see how your object will look in-game. Press the compass buttons to rotate the camera to that direction. If you want you can parent lights to "The Sims Rotation Origin" object so that they will follow the camera.
+You can press the "Set resolution and camera" button to set the active camera and image size to The Sims 1 dimensions. Activate the camera [and zoom 1:1](https://github.com/user-attachments/assets/6a8d24f4-3a9c-44e1-930d-ca78a41b77b1) to see how your object will look in-game. Press the compass buttons to rotate the camera to that direction. If you want you can parent lights to "The Sims Rotation Origin" object so that they will follow the camera.
 
 ![blenderviewport](https://github.com/mixsims/ts1-renderer/assets/167040362/512350b2-b905-4a30-bab9-ee7225912948)
 
