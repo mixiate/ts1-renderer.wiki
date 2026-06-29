@@ -12,7 +12,7 @@ To replace the sprites in an object, you need to export an objects description f
 The add-on is used through a panel in the right sidebar of the 3D view. Select the "The Sims" tab, and then press setup on the panel. Save your blend file in the folder with the exported xml and name it the same as the xml file. Press compile to make sure the compiler can find all your files, so that we are ready to replace the sprites.
 
 Since we're making a 2x1 table, set the x dimension to 2. This object uses flipped sprites, which means only 2 angles are rendered, and the other 2 are flipped. Turn off Render NW and Render SW so we can do the same.
-Alternatively you can add all 4 rotations to the object's draw groups by pressing the Add Rotations button. This lets you render all 4 rotations and the object will use them. You can find out more on the [[Adding all 4 rotations to an object]] page.
+Alternatively you can add all 4 rotations to the objects draw groups by pressing the Add Rotations button. This lets you render all 4 rotations and the object will use them. You can find out more on the [[Adding all 4 rotations to an object]] page.
 
 In the xml file we can see that this object is using sprite ids 100 and 101. Set the base sprite id to 100 so that we will replace these sprites in the object. Multi tile objects will have consecutive sprite IDs per tile, starting from the base.
 
